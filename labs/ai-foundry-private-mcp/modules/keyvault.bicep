@@ -11,6 +11,7 @@ param tenantId string
 param vmPrincipalId string
 
 @description('Secrets to store in Key Vault as key-value pairs')
+@secure()
 param secrets object
 
 @description('Subnet ID for private endpoint')
